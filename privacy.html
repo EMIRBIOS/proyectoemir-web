@@ -3,43 +3,136 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aviso de Privacidad y Propiedad Intelectual | PROYECTO EMIR</title>
+    <title>Aviso de Privacidad y Propiedad Intelectual | PROYECTO EMIR v1.0</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <style>
+      :root {
+        --bg: #07090e;
+        --surface: #0d121d;
+        --border: #1e293b;
+        --text: #e2e8f0;
+        --text-strong: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #22d3ee;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
-        background: #07090e;
-        color: #e2e8f0;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+        font-size: 16px;
         line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
       }
-      .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; }
-      h1 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
-      h2 { color: #22d3ee; font-size: 1.1rem; margin-top: 28px; }
-      p { color: #cbd5e1; font-size: 0.95rem; }
-      a { color: #22d3ee; }
-      .meta { color: #94a3b8; font-family: ui-monospace, monospace; font-size: 0.82rem; }
+      .wrap {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 48px 24px 64px;
+      }
+      .back-link {
+        display: inline-block;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--accent);
+        text-decoration: none;
+        margin-bottom: 24px;
+      }
+      .back-link:hover {
+        text-decoration: underline;
+      }
+      h1 {
+        color: var(--text-strong);
+        font-size: clamp(1.65rem, 3vw, 2.2rem);
+        line-height: 1.2;
+        margin: 0 0 10px;
+      }
+      .meta {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 0.82rem;
+        color: var(--muted);
+        padding-bottom: 24px;
+        border-bottom: 1px solid var(--border);
+      }
+      section {
+        margin-top: 28px;
+        padding: 24px;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+      h2 {
+        color: var(--accent);
+        font-size: 1.05rem;
+        margin: 0 0 10px;
+      }
+      p {
+        margin: 0;
+        color: #cbd5e1;
+        font-size: 0.94rem;
+      }
+      p + p {
+        margin-top: 10px;
+      }
+      strong {
+        color: var(--text-strong);
+      }
     </style>
   </head>
   <body>
     <main class="wrap">
-      <p><a href="./">← Volver a www.proyectoemir.me</a></p>
-      <h1>Aviso de Privacidad, Transparencia Cloud y Propiedad Intelectual</h1>
-      <div class="meta">PROYECTO EMIR (EMIR_BIO) · Titular: Emir Daniel Esteban Valderrama · emir@proyectoemir.me</div>
+      <a href="./" class="back-link">← Volver a www.proyectoemir.me</a>
+      <h1>Aviso de Privacidad, Gobernanza Zero-Trust y Propiedad Intelectual</h1>
+      <div class="meta">
+        PROYECTO EMIR (EMIR_BIO) · Titular 100%: Emir Daniel Esteban Valderrama · Expediente IMPI MX/a/2026/012987 · emir@proyectoemir.me
+      </div>
 
-      <h2>1. Alcance de la Información Pública</h2>
-      <p>
-        El sitio corporativo www.proyectoemir.me y la plataforma de demostración ejecutiva hospedada en Google Cloud Run exponen especificaciones arquitectónicas, modelado matemático pre-silicio MPW, proyecciones Serie A y las 18 reivindicaciones públicas radicadas bajo el expediente IMPI MX/a/2026/012987 (Folio PASE MX/E/2026/081063). Los secretos industriales de manufactura permanecen protegidos y excluidos del acceso público conforme a los Artículos 82 a 86 de la LFPPI.
-      </p>
+      <section>
+        <h2>1. Alcance Curado de la Sala Evaluadora (9 Subproyectos EMIR v1.0)</h2>
+        <p>
+          El portal corporativo <strong>www.proyectoemir.me</strong> y la Sala Evaluadora en Google Cloud Run exponen exclusivamente las especificaciones verificables del sistema <strong>EMIR v1.0</strong>: <strong>6 módulos del Núcleo Físico Hardware</strong>, <strong>3 módulos Jurídicos y Financieros Serie A</strong>, las <strong>18 reivindicaciones públicas</strong> y sus 6 figuras técnicas radicadas bajo el expediente <strong>IMPI MX/a/2026/012987</strong> (prioridad 21/10/2026; folio PASE <strong>MX/E/2026/081063</strong>; Examen de Forma aprobado el 19/11/2026 bajo folio <strong>MX/E/2026/086234</strong>, Art. 106 LFPPI).
+        </p>
+        <p>
+          Los parámetros de deposición atómica (ALD), librerías PDK/GDSII, archivos de fabricación Pre-Silicio y líneas de investigación exploratoria permanecen excluidos del entorno público y resguardados como secreto industrial conforme a los Artículos 82 a 86 y 107 de la Ley Federal de Protección a la Propiedad Industrial (LFPPI) y al Artículo 39 del Acuerdo sobre los ADPIC.
+        </p>
+      </section>
 
-      <h2>2. Uso de Datos en Diligencia Debida</h2>
-      <p>
-        Cualquier dato de contacto enviado voluntariamente a emir@proyectoemir.me o registrado mediante acuse de evaluación en Cloud Firestore se utiliza exclusivamente para fines de evaluación técnica, programas de infraestructura en la nube y comunicación con inversionistas autorizados.
-      </p>
+      <section>
+        <h2>2. Portada Bloqueada Zero-Trust, Pases Nominales y NDA</h2>
+        <p>
+          El acceso al simulador interactivo y al dossier probatorio está restringido mediante una <strong>Portada Bloqueada Zero-Trust</strong>. Todo examinador, inversionista o auditor técnico requiere un <strong>Pase Nominal individualizado</strong> emitido por el titular (<span style="font-family: 'JetBrains Mono', monospace;">EMIR1-...</span>) y la aceptación expresa de un Acuerdo de Confidencialidad (NDA) previa a cualquier visualización.
+        </p>
+        <p>
+          La validación de pases nominales, la fecha de aceptación del NDA y la trazabilidad básica de evaluación se almacenan bajo reglas estrictas de seguridad en <strong>Cloud Firestore</strong> sin habilitar consulta ni enumeración pública entre terceros.
+        </p>
+      </section>
 
-      <h2>3. Contacto Corporativo</h2>
-      <p>
-        Para solicitudes de evaluación institucional, licenciamiento o privacidad, escribir a <strong>emir@proyectoemir.me</strong> (León, Guanajuato, México).
-      </p>
+      <section>
+        <h2>3. Exclusividad Administrativa y Uso de Datos</h2>
+        <p>
+          La administración del sistema —emisión y revocación de pases, registro de hitos y acceso a módulos reservados— está restringida de forma exclusiva mediante autenticación verificada con Google Auth vinculada a la cuenta del titular e inventor único.
+        </p>
+        <p>
+          Los datos de identificación proporcionados voluntariamente al solicitar acceso o enviar correo a <strong>emir@proyectoemir.me</strong> se utilizan únicamente para diligencia debida técnica, examinación oficial ante oficinas de propiedad industrial, evaluación Serie A y vinculación con programas de infraestructura en la nube.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Contacto Corporativo y Derechos de Privacidad</h2>
+        <p>
+          Para ejercer derechos de rectificación, revocación o consultas de licenciamiento e inspección técnica oficial, contactar directamente a <strong>emir@proyectoemir.me</strong> (León, Guanajuato, México).
+        </p>
+      </section>
     </main>
   </body>
 </html>
