@@ -6,11 +6,14 @@
     <title>PROYECTO EMIR v1.0 | Arquitectura Memristiva Cuaternaria HfO2 y Refrigeración Galinstan Cero Agua</title>
     <meta
       name="description"
-      content="PROYECTO EMIR v1.0 (EMIR_OS): arquitectura memristiva cuaternaria en HfO2, refrigeración microfluídica cerrada de Galinstan en AlN de 12.5 µm (WUE 0.00 L/kWh), mitigación térmica VDIV en 3.33 µs y Data Room Zero-Trust bajo patente IMPI MX/a/2026/012987."
+      content="PROYECTO EMIR v1.0 (EMIR_OS): arquitectura memristiva cuaternaria en HfO2, refrigeración Galinstan en AlN de 12.5 µm (WUE 0.00 L/kWh), VDIV 3.33 µs, puente Drop-In -86.45% CapEx y Data Room Zero-Trust (IMPI MX/a/2026/012987)."
     />
+    <meta name="author" content="Emir Daniel Esteban Valderrama" />
     <link rel="canonical" href="https://www.proyectoemir.me/" />
     <link rel="icon" type="image/jpeg" href="logo.jpg" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PROYECTO EMIR v1.0 · EMIR_BIO" />
+    <meta property="og:locale" content="es_MX" />
     <meta property="og:url" content="https://www.proyectoemir.me/" />
     <meta
       property="og:title"
@@ -19,8 +22,18 @@
     <meta property="og:image" content="https://www.proyectoemir.me/logo.jpg" />
     <meta
       property="og:description"
-      content="Tecnología TRL-3 / TRL-4 Pre-Silicio MPW fundada por Emir Daniel Esteban Valderrama. Patente IMPI MX/a/2026/012987 (Examen de Forma Aprobado), -90.67% energía de enfriamiento no-IT, Payback Serie A 14.84 meses y Data Room protegido con pase nominal y NDA."
+      content="Tecnología TRL-3 / TRL-4 Pre-Silicio MPW fundada por Emir Daniel Esteban Valderrama. IMPI MX/a/2026/012987 (Forma Aprobada MX/E/2026/086234), 10/10 invariantes deterministas, -90.67% enfriamiento no-IT, Payback 14.84 meses y Data Room Zero-Trust."
     />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="PROYECTO EMIR v1.0 | Arquitectura Cuaternaria HfO2 y Refrigeración Galinstan"
+    />
+    <meta
+      name="twitter:description"
+      content="TRL-3/4 Pre-Silicio MPW · IMPI MX/a/2026/012987 · WUE 0.00 L/kWh · VDIV 3.33 µs · -90.67% energía no-IT · Payback 14.84m · 24 Subproyectos Vitrina y 9 Núcleo Verificable."
+    />
+    <meta name="twitter:image" content="https://www.proyectoemir.me/logo.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -890,7 +903,7 @@
 
               <div class="schematic-foot">
                 <span>León, Guanajuato, México</span>
-                <span>9 subproyectos verificables + NDA obligatorio</span>
+                <span>24 Vitrina · 9 Núcleo Verificable · Motor 10/10</span>
               </div>
             </aside>
           </div>
@@ -996,6 +1009,32 @@
                 f₀ = 868.0 MHz | Z₀ = 50.0 Ω (Pin R20) | S₁₁ = -28.4 dB | Fade Margin = 41.2 dB
               </div>
             </article>
+
+            <article class="bento-card bento-span-2">
+              <div>
+                <div class="bento-index">05. Adopción Drop-In y Seguridad Post-Cuántica</div>
+                <h3>Puente Síncrono 48.0 V DC (Zero-Rip-and-Replace) &amp; Q-PUF On-Die</h3>
+                <p>
+                  El códec hardware Gray + ECC SEC-DED (39,32) con FIFO de 512 palabras sincronizado al bus FMC @ 100 MHz (400 MB/s) logra 100.0000% de fidelidad sin pérdida de tramas y reduce la barrera CapEx en -86.45% sin sustituir racks OCP existentes (piso 47.40+ V DC bajo ráfagas +280%). Integra clave física Q-PUF (Reiv. 11) con entropía NIST H_min = 0.9998 y borrado anti-FIB en 1.2 ns.
+                </p>
+              </div>
+              <div class="formula-line mono">
+                Drop-In CapEx -86.45% | FIFO 512w (0 pérdidas) | Q-PUF H_min 0.9998 | Wipe 1.2 ns | DPA 0.00%
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div>
+                <div class="bento-index">06. Auditoría Matemática Determinista</div>
+                <h3>Motor Único Clean-Room (10/10 Invariantes · 29/29 Subproyectos)</h3>
+                <p>
+                  La plataforma ejecuta ecuaciones gobernantes en tiempo real (RK4 acoplado y Newton-Raphson) sin aleatoriedad sintética, validando 29 subproyectos y 10 invariantes físicos, hidráulicos, RF y econométricos sobre registros auditados de caja negra (v1.0.4).
+                </p>
+              </div>
+              <div class="formula-line mono">
+                10/10 Invariantes OK | 18/18 Reivs. Trazadas | 0.00% Aleatoriedad Sintética
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -1045,9 +1084,19 @@
                     <td class="val-emir tabular">41.2 dB · S₁₁ -28.4 dB @ 50.0 Ω</td>
                   </tr>
                   <tr>
-                    <td>Riesgo de Colisión Freedom-to-Operate (FTO)</td>
+                    <td>Barrera CapEx de Integración (Drop-In Rack 48V)</td>
+                    <td class="val-legacy tabular">Reemplazo total de rack/planta</td>
+                    <td class="val-emir tabular">-86.45% CapEx · 100% fidelidad Gray/SEC-DED</td>
+                  </tr>
+                  <tr>
+                    <td>Auditoría Física y Seguridad Q-PUF</td>
+                    <td class="val-legacy tabular">Modelos aislados / Flash vulnerable</td>
+                    <td class="val-emir tabular">10/10 invariantes · H_min 0.9998 · DPA 0.00%</td>
+                  </tr>
+                  <tr>
+                    <td>Cribado Freedom-to-Operate (FTO Preliminar)</td>
                     <td class="val-legacy tabular">Pendiente análisis</td>
-                    <td class="val-emir tabular">0.00% colisión verificada</td>
+                    <td class="val-emir tabular">Sin colisión directa (no vinculante · sujeto a IMPI)</td>
                   </tr>
                 </tbody>
               </table>
@@ -1056,7 +1105,7 @@
             <aside class="series-a-panel" aria-label="Resumen financiero Serie A">
               <h3>Parámetros Financieros Serie A</h3>
               <p style="margin:0; font-size:0.9rem; color:var(--muted);">
-                Proyección auditada mediante simulador Newton-Raphson bajo escenario operativo industrial en centros de datos de IA.
+                Proyección determinista auditada mediante simulador Newton-Raphson bajo escenario operativo industrial en centros de datos de IA (2.5 MW IT).
               </p>
               <ul class="metric-list">
                 <li>
@@ -1072,12 +1121,20 @@
                   <span class="tabular">$0.0588 / kWh</span>
                 </li>
                 <li>
+                  <span>Reducción CapEx Drop-In</span>
+                  <span class="tabular" style="color:var(--emerald);">-86.45%</span>
+                </li>
+                <li>
+                  <span>Auditoría Clean-Room</span>
+                  <span class="tabular">10/10 Invariantes (29/29)</span>
+                </li>
+                <li>
                   <span>Madurez Tecnológica Actual</span>
-                  <span class="tabular">TRL-3 / TRL-4 MPW</span>
+                  <span class="tabular">TRL-3 / TRL-4 Pre-Silicio MPW</span>
                 </li>
                 <li>
                   <span>Estatus Legal IMPI</span>
-                  <span class="tabular" style="color:var(--accent);">Forma Aprobada</span>
+                  <span class="tabular" style="color:var(--accent);">PASE 081063 · Forma 086234</span>
                 </li>
               </ul>
             </aside>
@@ -1100,8 +1157,8 @@
                 Expediente mexicano <strong>IMPI MX/a/2026/012987</strong> (prioridad 21/10/2026; folio PASE <strong>MX/E/2026/081063</strong>; Examen de Forma aprobado el 19/11/2026 mediante folio <strong>MX/E/2026/086234</strong> conforme al Art. 106 de la LFPPI).
               </p>
               <ul class="clean-list">
-                <li><strong>18 reivindicaciones públicas</strong> íntegras y 6 figuras técnicas de referencia para análisis de patentabilidad WIPO/IMPI.</li>
-                <li><strong>9 subproyectos verificables EMIR v1.0</strong> accesibles en Sala Evaluadora: 6 módulos del Núcleo Físico Hardware y 3 módulos Jurídicos y Financieros Serie A.</li>
+                <li><strong>18 reivindicaciones públicas</strong> íntegras, 6 figuras técnicas y 27 hojas en sigilo (Art. 107 LFPPI) para análisis de patentabilidad WIPO/IMPI.</li>
+                <li><strong>24 subproyectos en Vitrina Ejecutiva</strong> (integrando los <strong>9 módulos del Núcleo Verificable EMIR v1.0</strong>: 6 Hardware + 3 Jurídicos/Serie A) dentro de 29 módulos auditados al 100% con motor determinista.</li>
                 <li><strong>Reserva de secretos industriales</strong> sobre recetas ALD de HfO₂, reglas PDK/GDSII y líneas exploratorias conforme a los Artículos 82–86 y 107 de la LFPPI y Art. 39 del ADPIC.</li>
               </ul>
             </article>
@@ -1181,7 +1238,7 @@
                     name="passCode"
                     type="text"
                     class="input-ctrl mono"
-                    placeholder="Ej. EMIR1-IMPI-8421"
+                    placeholder="Ej. EMIR1-IMPI-2026-A1B2C3"
                     autocomplete="off"
                     spellcheck="false"
                     required
@@ -1349,12 +1406,12 @@
 
             lastGeneratedBrief = [
               "SOLICITUD DE PASE NOMINAL — DATA ROOM EMIR v1.0",
-              "Expediente de referencia: IMPI MX/a/2026/012987",
+              "Expediente de referencia: IMPI MX/a/2026/012987 (PASE 081063 · Forma 086234)",
               "Solicitante: " + name,
               "Institución / Fondo: " + org,
               "Correo corporativo: " + email,
               "Perfil de evaluación: " + profile,
-              "Alcance requerido: Sala Evaluadora (9 subproyectos verificables EMIR 1.0 + NDA obligatorio)"
+              "Alcance requerido: Sala Evaluadora Vitrina (24 subproyectos · 9 Núcleo Verificable EMIR v1.0 + NDA obligatorio)"
             ].join("\n");
 
             briefPreview.textContent = lastGeneratedBrief;
